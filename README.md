@@ -1,6 +1,6 @@
 # Clés USB bootables : diagnostic et réparation
 
-**Auteur :** Junaid Saleem — BTS SIO, option SISR  
+**Auteur :** Junaid Saleem - BUT Informatique 
 **Contexte :** SAE « Installation d’un poste pour le développement ».
 
 ## Objectif
@@ -60,4 +60,4 @@ Balena Etcher et Rufus ne répondent pas toujours aux mêmes besoins. Le choix d
 
 ## Auteur
 
-Junaid Saleem — [LinkedIn](https://linkedin.com/in/junaidsaleem-contact)
+Junaid Saleem - [LinkedIn](https://linkedin.com/in/junaidsaleem-contact)
